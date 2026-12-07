@@ -30,7 +30,7 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [Frontend Mentor Solution](YOUR-SOLUTION-URL)
+- Solution URL: [github.com/aaldawy923-oss/social-links-profile-main](YOUR-SOLUTION-URL)
 - Live Site URL: [Live Demo](YOUR-LIVE-SITE-URL)
 
 ## My Process
