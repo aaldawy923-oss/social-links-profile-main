@@ -31,7 +31,8 @@ Users should be able to:
 ### Links
 
 - Solution URL: [github.com/aaldawy923-oss/social-links-profile-main](YOUR-SOLUTION-URL)
-- Live Site URL: [Live Demo](YOUR-LIVE-SITE-URL)
+- Live Site URL: [https://aaldawy923-oss.github.io/social-links-profile-main/
+](YOUR-LIVE-SITE-URL)
 
 ## My Process
 
